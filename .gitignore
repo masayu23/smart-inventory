@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+node_modules/
+dist/
+.vercel/
+logs/*.log
+logs/execution_traces.jsonl

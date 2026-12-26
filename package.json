@@ -1,0 +1,19 @@
+{
+  "name": "smart-inventory-management-agent",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/src/server.mjs",
+    "test": "node backend/test/deterministic.test.mjs",
+    "build": "npm --prefix frontend ci --include=dev && npm --prefix frontend run build",
+    "dev:frontend": "npm --prefix frontend run dev"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "pg": "^8.23.1"
+  }
+}
